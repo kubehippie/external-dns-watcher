@@ -1,5 +1,18 @@
 # Changelog
 
+## [3.6.3](https://github.com/kubehippie/external-dns-watcher/compare/v3.6.2...v3.6.3) (2026-11-30)
+
+### Bugfixes
+
+* **deps:** update golang:1.27 docker digest to 3102e2c ([#308](https://github.com/kubehippie/external-dns-watcher/issues/308)) ([5c4c06e](https://github.com/kubehippie/external-dns-watcher/commit/5c4c06eb7feaaecf3bc8a81880f8c5502106a43a))
+* **deps:** update golang:1.27 docker digest to 5f1b98f ([#309](https://github.com/kubehippie/external-dns-watcher/issues/309)) ([d681a1b](https://github.com/kubehippie/external-dns-watcher/commit/d681a1b7255805718f352b8ef32f85316f270db4))
+
+### Dependencies
+
+* **mise:** update dependency kubectl to v1.37.3 ([#311](https://github.com/kubehippie/external-dns-watcher/issues/311)) ([2d0c5db](https://github.com/kubehippie/external-dns-watcher/commit/2d0c5db97320bb4361a0e26369b9235caa6ab900))
+* **mise:** update dependency prek to v0.5.12 ([#313](https://github.com/kubehippie/external-dns-watcher/issues/313)) ([5c55562](https://github.com/kubehippie/external-dns-watcher/commit/5c55562fb1f8ca0441330b044c0519b30ee90449))
+* **patch:** update kubernetes monorepo to v0.37.3 ([#312](https://github.com/kubehippie/external-dns-watcher/issues/312)) ([c99f204](https://github.com/kubehippie/external-dns-watcher/commit/c99f20405dcea9564b1a23a73ce47effacc9b46c))
+
 ## [3.6.2](https://github.com/kubehippie/external-dns-watcher/compare/v3.6.1...v3.6.2) (2026-11-23)
 
 ### Bugfixes

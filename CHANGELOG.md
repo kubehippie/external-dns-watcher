@@ -1,5 +1,20 @@
 # Changelog
 
+## [3.7.0](https://github.com/kubehippie/external-dns-watcher/compare/v3.6.3...v3.7.0) (2026-12-07)
+
+### Bugfixes
+
+* **deps:** update golang:1.27 docker digest to 6c84d96 ([#314](https://github.com/kubehippie/external-dns-watcher/issues/314)) ([8c31ec8](https://github.com/kubehippie/external-dns-watcher/commit/8c31ec8f72fb95228f765a1d48ede9b0a85af062))
+
+### Dependencies
+
+* **minor:** update module github.com/onsi/ginkgo/v2 to v2.35.0 ([#315](https://github.com/kubehippie/external-dns-watcher/issues/315)) ([3d8444c](https://github.com/kubehippie/external-dns-watcher/commit/3d8444cc01337bc983ae938217be9fd3c3aba9bb))
+* **mise:** update dependency helm to v4.3.3 ([#319](https://github.com/kubehippie/external-dns-watcher/issues/319)) ([ff52aa2](https://github.com/kubehippie/external-dns-watcher/commit/ff52aa21ec04ce1af32ad6fa957c1be161df8fb0))
+* **mise:** update dependency helm-docs to v1.15.1 ([#316](https://github.com/kubehippie/external-dns-watcher/issues/316)) ([9b9b36b](https://github.com/kubehippie/external-dns-watcher/commit/9b9b36be35cfc84e762ef7758319986c36c83376))
+* **mise:** update dependency prek to v0.6.0 ([#317](https://github.com/kubehippie/external-dns-watcher/issues/317)) ([b159280](https://github.com/kubehippie/external-dns-watcher/commit/b159280c43e7af9a7fac1231aa6e3f294823441d))
+* **mise:** update dependency prek to v0.6.1 ([#320](https://github.com/kubehippie/external-dns-watcher/issues/320)) ([ab2302c](https://github.com/kubehippie/external-dns-watcher/commit/ab2302c2b2bab4ccca6152dbd0abe7b4a52c50bd))
+* **mise:** update dependency tilt to v0.38.0 ([#318](https://github.com/kubehippie/external-dns-watcher/issues/318)) ([b987db5](https://github.com/kubehippie/external-dns-watcher/commit/b987db5e8bdb4a6bcc44ae57e6008027431c7420))
+
 ## [3.6.3](https://github.com/kubehippie/external-dns-watcher/compare/v3.6.2...v3.6.3) (2026-11-30)
 
 ### Bugfixes

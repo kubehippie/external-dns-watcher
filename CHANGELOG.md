@@ -1,5 +1,24 @@
 # Changelog
 
+## [3.8.0](https://github.com/kubehippie/external-dns-watcher/compare/v3.7.0...v3.8.0) (2026-12-15)
+
+### Bugfixes
+
+* **deps:** update golang:1.27 docker digest to 45a6381 ([#321](https://github.com/kubehippie/external-dns-watcher/issues/321)) ([b691192](https://github.com/kubehippie/external-dns-watcher/commit/b691192439542f9b4db843fa91c7cae31c26dae0))
+* **deps:** update golang:1.27 docker digest to 69a6673 ([#330](https://github.com/kubehippie/external-dns-watcher/issues/330)) ([77e1294](https://github.com/kubehippie/external-dns-watcher/commit/77e1294572f7af573ad5f7daca74874ead0eaa6e))
+* **deps:** update golang:1.27 docker digest to 7e64013 ([#329](https://github.com/kubehippie/external-dns-watcher/issues/329)) ([050cc1a](https://github.com/kubehippie/external-dns-watcher/commit/050cc1a6d6dfe139a78f2dc6e314df0bd96a1d85))
+
+### Dependencies
+
+* **minor:** update dependency golangci/golangci-lint to v2.16.0 ([#328](https://github.com/kubehippie/external-dns-watcher/issues/328)) ([3ada68a](https://github.com/kubehippie/external-dns-watcher/commit/3ada68a38c2140b7cf731499b918e1a6942bfd74))
+* **minor:** update module github.com/onsi/ginkgo/v2 to v2.36.0 ([#323](https://github.com/kubehippie/external-dns-watcher/issues/323)) ([19ce20a](https://github.com/kubehippie/external-dns-watcher/commit/19ce20a726f53a3a36368eee64ee210c748cde41))
+* **minor:** update module github.com/onsi/ginkgo/v2 to v2.37.0 ([#331](https://github.com/kubehippie/external-dns-watcher/issues/331)) ([7b06451](https://github.com/kubehippie/external-dns-watcher/commit/7b06451620bcaddd75635630e1d777844ccb134c))
+* **minor:** update module github.com/onsi/gomega to v1.45.0 ([#324](https://github.com/kubehippie/external-dns-watcher/issues/324)) ([126f8d7](https://github.com/kubehippie/external-dns-watcher/commit/126f8d70920da77ec1d5dc13f81ff05e691dd43c))
+* **mise:** update dependency go to v1.27.5 ([#322](https://github.com/kubehippie/external-dns-watcher/issues/322)) ([a4cf898](https://github.com/kubehippie/external-dns-watcher/commit/a4cf8987c3c94afb47c10acb692d65816dca91f1))
+* **mise:** update dependency kubectl to v1.37.4 ([#325](https://github.com/kubehippie/external-dns-watcher/issues/325)) ([0a85446](https://github.com/kubehippie/external-dns-watcher/commit/0a854465c1191a387648a224b260e881fe38b225))
+* **mise:** update dependency yq to v4.55.1 ([#332](https://github.com/kubehippie/external-dns-watcher/issues/332)) ([9254f20](https://github.com/kubehippie/external-dns-watcher/commit/9254f202c38831afcf83323b370c624ad3668ed7))
+* **patch:** update kubernetes monorepo to v0.37.4 ([69748da](https://github.com/kubehippie/external-dns-watcher/commit/69748dadc3ebdbd2f701493f8ac551b6f33a8436))
+
 ## [3.7.0](https://github.com/kubehippie/external-dns-watcher/compare/v3.6.3...v3.7.0) (2026-12-07)
 
 ### Bugfixes

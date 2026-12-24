@@ -4,7 +4,7 @@ go 1.27.3
 
 require (
 	github.com/PaesslerAG/jsonpath v0.1.1
-	github.com/onsi/ginkgo/v2 v2.40.1
+	github.com/onsi/ginkgo/v2 v2.40.2
 	github.com/onsi/gomega v1.47.4
 	gopkg.in/yaml.v3 v3.0.1
 	k8s.io/api v0.37.4

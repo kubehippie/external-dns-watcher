@@ -1,5 +1,22 @@
 # Changelog
 
+## [3.10.0](https://github.com/kubehippie/external-dns-watcher/compare/v3.9.0...v3.10.0) (2026-12-28)
+
+### Dependencies
+
+* **minor:** update module github.com/onsi/ginkgo/v2 to v2.40.0 ([#351](https://github.com/kubehippie/external-dns-watcher/issues/351)) ([953dc26](https://github.com/kubehippie/external-dns-watcher/commit/953dc262022e104a763205d832c5da9d224d6bd3))
+* **minor:** update module github.com/onsi/ginkgo/v2 to v2.41.0 ([#361](https://github.com/kubehippie/external-dns-watcher/issues/361)) ([749e9a5](https://github.com/kubehippie/external-dns-watcher/commit/749e9a50206c2cf8e342c61dcdc896825ef824bf))
+* **mise:** update dependency prek to v0.6.2 ([#349](https://github.com/kubehippie/external-dns-watcher/issues/349)) ([b525c46](https://github.com/kubehippie/external-dns-watcher/commit/b525c46d313e9c271c835612154514a6363fa60b))
+* **patch:** update module github.com/onsi/ginkgo/v2 to v2.40.1 ([#352](https://github.com/kubehippie/external-dns-watcher/issues/352)) ([72a8546](https://github.com/kubehippie/external-dns-watcher/commit/72a85468cf03e98f592114abcf0ff4ab902c466e))
+* **patch:** update module github.com/onsi/ginkgo/v2 to v2.40.2 ([#354](https://github.com/kubehippie/external-dns-watcher/issues/354)) ([9d441d8](https://github.com/kubehippie/external-dns-watcher/commit/9d441d8aa08165118afa653cd40f3c7828ab217d))
+* **patch:** update module github.com/onsi/ginkgo/v2 to v2.40.3 ([#356](https://github.com/kubehippie/external-dns-watcher/issues/356)) ([6ca8abe](https://github.com/kubehippie/external-dns-watcher/commit/6ca8abe037ef5b2629255ef55c501d0bcc09187a))
+* **patch:** update module github.com/onsi/ginkgo/v2 to v2.40.4 ([#358](https://github.com/kubehippie/external-dns-watcher/issues/358)) ([1c9973a](https://github.com/kubehippie/external-dns-watcher/commit/1c9973a426924742ab99729826c22c9ab1334da8))
+* **patch:** update module github.com/onsi/ginkgo/v2 to v2.40.5 ([#359](https://github.com/kubehippie/external-dns-watcher/issues/359)) ([f9d519b](https://github.com/kubehippie/external-dns-watcher/commit/f9d519b825203dd9ab74c36105cedc3da12e38a5))
+* **patch:** update module github.com/onsi/gomega to v1.47.2 ([#350](https://github.com/kubehippie/external-dns-watcher/issues/350)) ([098daed](https://github.com/kubehippie/external-dns-watcher/commit/098daed3adf64090ba06424d2572fb11ede6911b))
+* **patch:** update module github.com/onsi/gomega to v1.47.3 ([#353](https://github.com/kubehippie/external-dns-watcher/issues/353)) ([ca077d9](https://github.com/kubehippie/external-dns-watcher/commit/ca077d940ba50a019cf44776ea72c383c8c858ea))
+* **patch:** update module github.com/onsi/gomega to v1.47.4 ([#355](https://github.com/kubehippie/external-dns-watcher/issues/355)) ([26d5c7d](https://github.com/kubehippie/external-dns-watcher/commit/26d5c7d6e75c43d774fcb970d81f07da4f564c62))
+* **patch:** update module github.com/onsi/gomega to v1.47.5 ([#357](https://github.com/kubehippie/external-dns-watcher/issues/357)) ([fc2fcef](https://github.com/kubehippie/external-dns-watcher/commit/fc2fcefe7f99e06e49d42dc2319c5947b7d5c1cc))
+
 ## [3.9.0](https://github.com/kubehippie/external-dns-watcher/compare/v3.8.0...v3.9.0) (2026-12-21)
 
 ### Bugfixes
